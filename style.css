@@ -1,0 +1,114 @@
+@import url(https://fonts.google.com/specimen/League+Spartan);
+
+body {
+    font-family: 'League Spartan',sans-serif;
+    /* background-color: aqua; */
+}
+
+h1 {
+    text-align: left;
+}
+
+.half {
+    display: flex;
+    justify-content: space-between;
+    /* background-color: aqua; */
+}
+
+.main {
+    margin-left: 10%;
+    margin-right: 10%;
+    /* display: flex; */
+    /* background-color : mediumblue; */
+}
+
+.text {
+    width: 30%;
+    /* background-color: aqua; */
+}
+
+.star {
+    background-color: hsl(300, 24%, 96%);
+    color: hsl(300, 43%, 22%);
+    /* padding-top: 1px;
+    padding-bottom: 1px; */
+    margin: 15px;
+    width: 50%;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.stars {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: flex-end; */
+    background-color: aqua;
+    /* padding-left: 50%; */
+    /* justify-content: flex-end; */
+    width: 500px;
+}
+
+.review {
+    background-color: hsl(300, 43%, 22%);
+    color: hsl(300, 24%, 96%);
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.reviews {
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: flex-end; */
+    
+}
+
+.star:nth-child(1) { margin-left: 0; }
+.star:nth-child(2) { margin-left: 30px; margin-top: 5px;}
+.star:nth-child(3) { margin-left: 60px; margin-top: 5px;}
+
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 600px) {
+    .text {
+        width: 90%;
+        text-align: center;
+    }
+
+    h1 {
+    text-align: center
+        }
+
+    .half {
+        display: contents;
+    }
+
+    body {
+        align-items: center;
+    }
+
+    .review {
+        height: 0%;
+        width: 70%;
+    }
+
+    .star {
+        width: 75%;
+    }
+
+    .main {
+        margin-left: 0px;
+        margin-right: 0px;
+        /* margin: auto; */
+        width: 10 0%;
+    }
+}
